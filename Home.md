@@ -4,7 +4,7 @@ The theory is that some systems are best built in layers. The IP stack is like t
 
 Broken into 3 parts it's massive multiplayer online games (and VR), twitter like social message delivery services, and internet of things services.
 
-See: 
+
 
 
 
