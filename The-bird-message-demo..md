@@ -1,6 +1,6 @@
 This is an example of using the message platform to deliver messages across topics more or less like a twitter only without any persistence. 
 
-The demo is [live here](http://go2here.com) and the source is WootWideChat.html in the WebContent folder.
+The demo is [live here](http://go2here.com) and the source is ``` WootWideChat.html ``` in the WebContent folder.
 
 The basic messages to send to the server are:
 
