@@ -4,7 +4,9 @@ The theory is that some systems are best built in layers. The IP stack is like t
 
 Use cases might be massive multiplayer online games (and [VR](https://github.com/awootton/GeneralWorldwideExecutingMessagingSystem1/wiki/Metaverse-manifesto:--metaversenet.)), twitter like social [message delivery](https://github.com/awootton/GeneralWorldwideExecutingMessagingSystem1/wiki/The-bird-message-demo.) services, and internet of things services.
 
-Examples are in the works. 
+The service is running at ws://go2here.com:8081 and the messages allowed are documented in the [The-bird-message-demo]
+
+More examples are in the works. 
 
 
 
