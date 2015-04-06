@@ -17,3 +17,5 @@ I thought it was always a part of the VR lore, eg. Snow Crash or Ready Player On
 What does this mean to you?
 
 You can add real time interactivity to your project now. We can together begin to define some of the ways in which we, as designers and programmers and architects, would like to interact with the system I am calling the metaversenet. I am proposing that the interaction happens in Javascript (I think WebVR) and that there will be an API for that. You can influence what the most basic API's will look like and YOU can build additional capabilities on top of that framework. 
+
+See: Photon by exitgames, boltengine, and Unity networking for prior art. 
