@@ -1,6 +1,8 @@
 Welcome to the GeneralWorldwideExecutingMessagingSystem wiki.
 
-[The system is no-longer live and demo's are'nt online](http://go2here.com) so we're in a sort of alpha release state. 
+The server is no longer running. 
+
+[The system is no-longer live](http://go2here.com) so we're in a sort of alpha release state. 
 
 The theory is that some systems are best built in layers. The IP stack is like that. Many systems are like that. G.W.E.M.S, or gwems, is a lower layer upon which other services can be build. What it does is deliver messages from those who *produce* them to those who *consume* them in an optimized distributed way. The messages are simple and the backbone doesn't have to be aware of all of their semantics. 
 
